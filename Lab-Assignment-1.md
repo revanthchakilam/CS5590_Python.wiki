@@ -6,6 +6,8 @@ Team id # 16
 ***
 Lab #1
 ***
+Youtube link: [Watch the video here](https://youtu.be/aOqBqopCMT0)
+***
 # Introduction
 
 This Wiki/Report contains the basic Python programming concepts which includes Object Oriented approaches (Polymorphism, Inheritance, Data Encapsulation), class design, implementing data structures(list, array, tuples, set), random number generation, logical algorithms/problems etc
