@@ -22,9 +22,31 @@ This Wiki/Report contains the basic Python programming concepts which includes O
 
 # Task 1: Validation of passwords
 
-## Method:  
+## Approach/Method:  
 We need to take input from the user and validate the input with the password criteria. For the validation we used regular expressions for pattern matching and loops and conditional statements, user defined functions etc and displaying the success and failure messages 
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/1a.JPG)
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/1b.JPG)
+
+# Task 2: To allow input fro the user and find Middle word, Longest word and also Reverse the words in the sentence
+## Approach/Method: 
+Firstly we allow input sentence from the user and initialize few variables like index, maximum length, words length and declare an empty array for the middle words and declare a list for reversing the sentence. For finding the middle word I divided the words length by 2 and based on the reminder setting the index and retrieving the middle words. For finding the longest word iterating all the words with its lengths and while comparison between the word lengths, I add the longest word to the empty string declared earlier. For reversing the sentence, iterate all the words and reverse each word and append the reversed word to the list
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/2a.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/2b.JPG)
+
+# Task 3: To find the triplets which sums to zero
+## Approach/Method: 
+From Itertools import the combinations package. Declare a list with the input and combination value as 3 such that triplets of 3 numbers are iterated. Define an empty array and initialize a variable index to 0. Now using a range function from 0 to length of the list, iterate through each value and check if sum becomes equal to zero. When the sum is equal to zero append the value from the list based on the index position.
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/3a.JPG)
+
+# Task 4: To find the common and uncommon elements between the two classes/lists  
+## Approach/Method:
+Declare the input lists of 2 classes and sort both the lists. Find the length of the each list and store the values. Initialize two indexes with 0 for each of the list. Crate an empty arrays for common and uncommon students. Using condition statements (if,else,elseif,while) iterate both the list with one of the static and second list go through all elements. When ever a common element is found, append that particular name based on the list index in to the output array we created. Follow vice versa for uncommon elements.
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4a.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4b.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4c.JPG)
