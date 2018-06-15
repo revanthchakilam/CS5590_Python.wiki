@@ -22,8 +22,9 @@ This Wiki/Report contains the basic Python programming concepts which includes O
 
 # Task 1: Validation of passwords
 
-## Method:  We need to take input from the user and validate the input with the password criteria. For the validation we used regular expressions for pattern matching and loops and conditional statements, user defined functions etc and displaying the success and failure messages 
+## Method:  
+We need to take input from the user and validate the input with the password criteria. For the validation we used regular expressions for pattern matching and loops and conditional statements, user defined functions etc and displaying the success and failure messages 
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/1a.JPG)
-## Output
+
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/1b.JPG)
