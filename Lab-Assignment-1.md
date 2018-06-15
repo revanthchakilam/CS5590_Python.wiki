@@ -50,3 +50,19 @@ Declare the input lists of 2 classes and sort both the lists. Find the length of
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4a.JPG)
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4b.JPG)
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/4c.JPG)
+
+# Task 5: Class design, multiple class creation. OOPS features etc
+## Approach/Method
+I have created 6 classes employee, fulltime employee,manager, recruiter, job applicants, interview schedule. Classemployee is the parent/base class which has parameters like name, dept, salary etc. Using constructor setter methods I have assigned values for the parameters and using getter methods displaying those values. Created child classes fulltime employee which extends parent class classemployee features and additionally employee city. In the same way another child class class Manager which has additional attribute experience. Scheduled an interview class which inherits from multiple classes called Recruiter and Applicants and displayed the interview schedule for the job applicant. In addition calculated the count of non full time employees and full time employees and their average salaries too.
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/5a.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/5b.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/5c.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/5d.JPG)
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/5e.JPG)
+ 
+# Task 6: Generate random array of size 15 and find min and max values from those array
+## Approach/Method
+Using numpy library importing it, I have declared the vector size of 15 ( using random class ) consisting of values ranging between 0 and 20. Using the predefined method "bincount" by passing "maximum repeated" as argument we can display the most frequent item from that vector.
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-1/Documentation/6a.JPG)
