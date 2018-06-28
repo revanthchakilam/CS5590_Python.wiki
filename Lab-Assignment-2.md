@@ -56,3 +56,36 @@ I have imported the necessary packages and nltk packages for performing NLP oper
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3c.JPG)
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3d.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3e.JPG)
+
+# Task 4: Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy.
+
+## Approach/Method: 
+
+If we make K a giant number then it will look at a lot of nearest neighbors, take the majority of them and assign the most frequent class, so the accuracy would be very bad because it would label everything as the most frequent class, which would not be true.
+
+If we make K too small like K=1 then the model will become incredibly complex because it will look at its nearest neighbor and if that one neighbor is class 2 then it will be class 2, but then if we take one next to it and that one ended up being class 3 then you’ll have a class 2 and 3 next to it, and if that continues you could end up with a checkered-like pattern, and a very complex model that won’t be able to generalize well.
+
+The simplest solution is probably K-Fold Cross Validation:
+You can use this method for any kind of model selection, but it is particularly suited here since: (i) you typically have only a few possible candidates for K (e.g. in the order 3 - 10 or 50 - 100); and (ii) performance is rather monotone on the number of neighbours.
+An alternative, widely used technique is bootstrapping. The choice of K equal to the square root of the number of instances is an empirical rule-of-thumb popularized by the "Pattern Classification"
+
+What I learned from the results is that K=10 was found through extensive experimentation to be the best number to use for KNN. Obviously, we can also find a good KNN for our specific model through trial and error.
+
+# Parameters: N/A
+
+# Evaluation/Discussion: 
+The program logic is been tested with various kinds of inputs and successfully executed in all cases.
+
+# Conclusion:
+The above tasks are been implemented from knowledge gained via class lectures and In-class programming.
+
+# References:
+
+- https://stackoverflow.com/ (for logic and errors)
+- https://www.geeksforgeeks.org/ (programming basics and libraries)
+- https://www.youtube.com/
+- https://www.researchgate.net/ (choosing a k value)
+
+
