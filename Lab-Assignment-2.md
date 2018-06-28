@@ -24,6 +24,10 @@ This Wiki/Report contains the basic Python programming concepts which include "I
 ## Approach/Method:  
 I have selected the iris data for my linear discriminant analysis. Firstly import all the necessary packages and load the iris data. Declare the necessary test, train variables and split the data between the test and training. I have assigned 30% test data. Apply the logistic regression and LDA model and do the prediction. Later I have found the accuracy of both the model predictions and displayed on the console. 
 
+The fundamental methods are different between Logistic regression and LDA. Discriminant analysis creates discriminant function(s) in order to maximize the difference between the groups on the function. Logistic regression works like ordinary least squares regression but on the logit of the dependent variable.
+
+Discriminant analysis is really used only for categorization. Logistic regression is often used when we aren’t even interested in categorization but in getting the odds ratios for each variable.
+
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/1a.JPG)
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/1b.JPG)
