@@ -10,4 +10,40 @@ Youtube link: [Watch the video here]()
 ***
 # Introduction
 
-This Wiki/Report contains the basic Python programming concepts which include "Introduction to machine learning, Terminology in machine learning, Regression, Clustering, Classification, Bias versus variance, evaluating model, Natural Language processing,Python NLTK package, Stemming, POS,Lemmatization, n grams, Name entity recognition
+This Wiki/Report contains the basic Python programming concepts which include "Introduction to machine learning, Terminology in machine learning, Regression, Clustering, Classification, Bias versus variance, evaluating model, Natural Language processing, Python NLTK package, Stemming, POS, Lemmatization, n-grams, Name entity recognition
+
+# Objectives
+
+- Task #1: Pick any dataset from the dataset sheet in the class sheet and make one prediction model using your imagination with Linear Discriminant Analysis
+- Task #2: Implement Support Vector Machine classification
+- Task #3: Reading an input and applying NLP techniques on the data
+- Task #4: Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. 
+
+# Task 1: Linear Discriminant Analysis
+
+## Approach/Method:  
+I have selected the iris data for my linear discriminant analysis. Firstly import all the necessary packages and load the iris data. Declare the necessary test, train variables and split the data between the test and training. I have assigned 30% test data. Apply the logistic regression and LDA model and do the prediction. Later I have found the accuracy of both the model predictions and displayed on the console. 
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/1a.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/1b.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/1c.JPG)
+
+# Task 2: Implement Support Vector Machine classification
+
+## Approach/Method: 
+I have selected the iris data for my linear discriminant analysis. Firstly import all the necessary packages and load the iris data. Declare the necessary test, train variables and split the data between the test and training. I have divided the data into 20% testing data, 80% training data. Followed by, I have applied SVC with both the kernel models a) Linear kernel b) RBF kernel. 
+
+I have predicted against the test data and calculated the accuracies for both the models and displayed them. From my results, RBF kernel model accuracy is consistently high along with splitting of test data. With IRIS dataset into consideration, RBF kernel is best. 
+You can increase the by normalizing the data, using the ensemble technique, which works like a democracy by taking votes from different sets of classifiers. You can also use a validation set, so instead of splitting the data into test and training, you would split the test into a test, training, and validation set and then do training, validation, and proceed to test. 
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/2a.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/2b.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/2c.JPG)
+
+# Task 3: Applying Natural Language Processing techniques
+
+## Approach/Method:
