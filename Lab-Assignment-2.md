@@ -46,4 +46,13 @@ You can increase the by normalizing the data, using the ensemble technique, whic
 
 # Task 3: Applying Natural Language Processing techniques
 
-## Approach/Method:
+## Approach/Method: 
+I have imported the necessary packages and nltk packages for performing NLP operations. I have created the input file with a text corpus and read the file. Then I loaded the input file data into a different variable and applied tokenization using wordnet database. Then I applied lemmatization to each word and printed the lemmas for each word by iterating each word through the corpus and applying it to the lemmatizer function. Then applied bigrams to the corpus and found the frequency count for each bigram. Also found the top 5 bigrams using counter functions. Applied concatenation in the end,
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3a.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3b.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3c.JPG)
+
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/3d.JPG)
