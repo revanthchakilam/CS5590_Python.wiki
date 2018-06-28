@@ -36,7 +36,8 @@ I have selected the iris data for my linear discriminant analysis. Firstly impor
 I have selected the iris data for my linear discriminant analysis. Firstly import all the necessary packages and load the iris data. Declare the necessary test, train variables and split the data between the test and training. I have divided the data into 20% testing data, 80% training data. Followed by, I have applied SVC with both the kernel models a) Linear kernel b) RBF kernel. 
 
 I have predicted against the test data and calculated the accuracies for both the models and displayed them. From my results, RBF kernel model accuracy is consistently high along with splitting of test data. With IRIS dataset into consideration, RBF kernel is best. 
-You can increase the by normalizing the data, using the ensemble technique, which works like a democracy by taking votes from different sets of classifiers. You can also use a validation set, so instead of splitting the data into test and training, you would split the test into a test, training, and validation set and then do training, validation, and proceed to test. 
+
+You can increase the by normalizing the data, using the ensemble technique, which works like a democracy by taking votes from different sets of classifiers. You can also use a validation set, so instead of splitting the data into test and training, you would split the test into a test, training, and validation set and then do training, validation, and proceed to test.
 
 ![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/2a.JPG)
 
@@ -63,15 +64,14 @@ I have imported the necessary packages and nltk packages for performing NLP oper
 
 ## Approach/Method: 
 
-If we make K a giant number then it will look at a lot of nearest neighbors, take the majority of them and assign the most frequent class, so the accuracy would be very bad because it would label everything as the most frequent class, which would not be true.
+If k value is huge, the accuracy would be very bad because it would point entire data at the most frequent class.
+If K value is too small like K=1 then model will become very complex 
+The simplest solution is K-Fold Cross Validation. Its advantages are
+(i)	you typically have only a few possible candidates for K 
+(ii)	performance is rather monotone on the number of neighbors.
+An alternative widely used technique is bootstrapping. The choice of K equal to the square root of the number of instances is an empirical rule-of-thumb popularized by the "Pattern Classification"
+The things I observed from the results was that value of K=10 was found through rigorous experiments to be the best k value to use for K Nearest Neighbor. Therefore, we can find a good KNN for our specific model through trial and error process.
 
-If we make K too small like K=1 then the model will become incredibly complex because it will look at its nearest neighbor and if that one neighbor is class 2 then it will be class 2, but then if we take one next to it and that one ended up being class 3 then you’ll have a class 2 and 3 next to it, and if that continues you could end up with a checkered-like pattern, and a very complex model that won’t be able to generalize well.
-
-The simplest solution is probably K-Fold Cross Validation:
-You can use this method for any kind of model selection, but it is particularly suited here since: (i) you typically have only a few possible candidates for K (e.g. in the order 3 - 10 or 50 - 100); and (ii) performance is rather monotone on the number of neighbours.
-An alternative, widely used technique is bootstrapping. The choice of K equal to the square root of the number of instances is an empirical rule-of-thumb popularized by the "Pattern Classification"
-
-What I learned from the results is that K=10 was found through extensive experimentation to be the best number to use for KNN. Obviously, we can also find a good KNN for our specific model through trial and error.
 
 # Parameters: N/A
 
