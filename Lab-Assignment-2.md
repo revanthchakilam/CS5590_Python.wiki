@@ -6,7 +6,7 @@ Team id # 16
 ***
 Lab #2
 ***
-Youtube link: 
+Youtube link: [watch the full video here](https://youtu.be/HRZJhTIIR-4)
 ***
 # Introduction
 
