@@ -76,6 +76,17 @@ The simplest solution is K-Fold Cross Validation. Its advantages are
 An alternative widely used technique is bootstrapping. The choice of K equal to the square root of the number of instances is an empirical rule-of-thumb popularized by the "Pattern Classification"
 The things I observed from the results was that value of K=10 was found through rigorous experiments to be the best k value to use for K Nearest Neighbor. Therefore, we can find a good KNN for our specific model through trial and error process.
 
+## k=1
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/4a.JPG)
+
+## output
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/4b.JPG)
+
+## k=80
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/4c.JPG)
+
+## output
+![](https://github.com/revanthchakilam/CS5590_Python/blob/master/LabAssignments/LabAssignment-2/documentation/4d.JPG)
 
 # Parameters: N/A
 
